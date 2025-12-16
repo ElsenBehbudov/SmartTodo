@@ -1,0 +1,47 @@
+input {
+  width: 70%;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #4f46e5;
+}
+
+button {
+  padding: 10px 14px;
+  margin-left: 8px;
+  border: none;
+  border-radius: 8px;
+  background: #4f46e5;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #4338ca;
+}
+li button {
+  margin-left: 6px;
+  font-size: 12px;
+}
+
+li button:nth-child(2) {
+  background: #22c55e;
+}
+
+li button:nth-child(2):hover {
+  background: #16a34a;
+}
+
+li button:nth-child(3) {
+  background: #ef4444;
+}
+
+li button:nth-child(3):hover {
+  background: #dc2626;
+}
